@@ -1,0 +1,92 @@
+{
+    "Part A": {
+        "scenario": "Part A",
+        "facts": {
+            "A": true,
+            "L": true,
+            "N": true,
+            "Q": false,
+            "R": false
+        },
+        "candidate_assignments": 262144,
+        "valid_models": 1,
+        "consistent": true,
+        "execution_time_seconds": 0.4765984000005119,
+        "classifications": {
+            "Q01": "FALSE",
+            "Q02": "TRUE",
+            "Q03": "TRUE",
+            "Q04": "TRUE",
+            "Q05": "TRUE",
+            "Q06": "TRUE",
+            "Q07": "TRUE",
+            "Q08": "TRUE",
+            "Q09": "TRUE",
+            "Q10": "TRUE",
+            "Q11": "TRUE",
+            "Q12": "TRUE",
+            "Q13": "FALSE",
+            "Q14": "FALSE",
+            "Q15": "FALSE"
+        }
+    },
+    "Part B": {
+        "scenario": "Part B",
+        "facts": {
+            "A": true,
+            "L": true,
+            "N": true,
+            "Q": false
+        },
+        "candidate_assignments": 262144,
+        "valid_models": 4,
+        "consistent": true,
+        "execution_time_seconds": 0.5821230999999898,
+        "classifications": {
+            "Q01": "UNKNOWN",
+            "Q02": "TRUE",
+            "Q03": "TRUE",
+            "Q04": "TRUE",
+            "Q05": "TRUE",
+            "Q06": "TRUE",
+            "Q07": "TRUE",
+            "Q08": "TRUE",
+            "Q09": "TRUE",
+            "Q10": "TRUE",
+            "Q11": "TRUE",
+            "Q12": "TRUE",
+            "Q13": "UNKNOWN",
+            "Q14": "FALSE",
+            "Q15": "UNKNOWN"
+        }
+    },
+    "Part C": {
+        "scenario": "Part C",
+        "facts": {
+            "A": true,
+            "Q": false,
+            "R": false
+        },
+        "candidate_assignments": 262144,
+        "valid_models": 30,
+        "consistent": true,
+        "execution_time_seconds": 0.7167508000002272,
+        "classifications": {
+            "Q01": "FALSE",
+            "Q02": "TRUE",
+            "Q03": "TRUE",
+            "Q04": "TRUE",
+            "Q05": "UNKNOWN",
+            "Q06": "UNKNOWN",
+            "Q07": "UNKNOWN",
+            "Q08": "TRUE",
+            "Q09": "TRUE",
+            "Q10": "TRUE",
+            "Q11": "UNKNOWN",
+            "Q12": "UNKNOWN",
+            "Q13": "FALSE",
+            "Q14": "FALSE",
+            "Q15": "FALSE"
+        }
+    }
+}
